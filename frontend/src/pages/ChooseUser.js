@@ -6,7 +6,7 @@
  * 
  * Key Features:
  * - Three role options: Admin, Student, Teacher
- * - Guest mode support - auto-login with demo credentials
+ * - Guest mode support - auto-login with  credentials
  * - Role-specific gradient colors and icons
  * - 3D hover effects on role cards
  * - Redirect to appropriate dashboard on successful login
@@ -35,8 +35,8 @@ const ChooseUser = ({ visitor }) => {
   const dispatch = useDispatch();
   const navigate = useNavigate();
 
-  // Demo password for guest mode login
-  const password = "123456";
+  //  password for guest mode login
+  //const password = "123456";
 
   // Extract user authentication state from Redux
   const { status, currentUser, currentRole } = useSelector(state => state.user);
@@ -49,7 +49,7 @@ const ChooseUser = ({ visitor }) => {
 
   /**
    * Handles navigation/login when a role card is clicked
-   * In guest mode: auto-logs in with demo credentials
+   * In guest mode: auto-logs in with  credentials
    * In normal mode: navigates to the role-specific login page
    * 
    * @param {string} user - Role type ('Admin', 'Student', or 'Teacher')
@@ -57,8 +57,9 @@ const ChooseUser = ({ visitor }) => {
   const navigateHandler = (user) => {
     if (user === "Admin") {
       if (visitor === "guest") {
-        // Guest mode: auto-login with admin demo credentials
-        const email = "monayemhossain347@gmail.com";
+        // Guest mode: auto-login with admin  credentials
+        const email = "salmasumi255@gmail.com";
+        const password = "123456";
         const fields = { email, password };
         setLoader(true);
         dispatch(loginUser(fields, user));
@@ -67,9 +68,10 @@ const ChooseUser = ({ visitor }) => {
       }
     } else if (user === "Student") {
       if (visitor === "guest") {
-        // Guest mode: auto-login with student demo credentials
-        const rollNum = "2";
-        const studentName = "taha";
+        // Guest mode: auto-login with student  credentials
+        const rollNum = "789168";
+        const studentName = "shila";
+        const password = "121212";
         const fields = { rollNum, studentName, password };
         setLoader(true);
         dispatch(loginUser(fields, user));
@@ -78,8 +80,9 @@ const ChooseUser = ({ visitor }) => {
       }
     } else if (user === "Teacher") {
       if (visitor === "guest") {
-        // Guest mode: auto-login with teacher demo credentials
-        const email = "meshkat@gmail.com";
+        // Guest mode: auto-login with teacher  credentials
+        const email = "sultanaaysha255@gmail.com";
+        const password = "123123";
         const fields = { email, password };
         setLoader(true);
         dispatch(loginUser(fields, user));
@@ -149,7 +152,7 @@ const ChooseUser = ({ visitor }) => {
           <HeaderTitle>Choose how you want to continue</HeaderTitle>
           <HeaderSubtitle>
             {visitor === "guest"
-              ? "Experience our platform with a demo account"
+              ? "Experience our platform with a  account"
               : "Login to access your personalized dashboard"}
           </HeaderSubtitle>
         </Header>

@@ -59,7 +59,7 @@ const Homepage = () => {
                 </StyledLink>
                 <StyledLink to="/chooseasguest">
                   <SecondaryButton variant="outlined" fullWidth>
-                    Explore as Demo Login
+                    Explore as  Login
                   </SecondaryButton>
                 </StyledLink>
               </ButtonGroup>

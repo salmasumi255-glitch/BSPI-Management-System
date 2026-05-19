@@ -6,7 +6,7 @@
  * 
  * Key Features:
  * - Role-based form fields (email for Admin/Teacher, rollNumber for Student)
- * - Guest mode login for demo purposes
+ * - Guest mode login for  purposes
  * - Form validation with error states
  * - Password visibility toggle
  * - Animated gradient backgrounds and decorative elements

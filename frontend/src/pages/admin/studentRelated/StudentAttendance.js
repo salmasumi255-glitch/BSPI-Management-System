@@ -140,10 +140,10 @@ const StudentAttendance = ({ situation }) => {
                                     {
                                         situation === "Student" &&
                                         <FormControl fullWidth>
-                                            <InputLabel id="demo-simple-select-label" sx={{ color: 'rgba(255,255,255,0.5)' }}>Select Subject</InputLabel>
+                                            <InputLabel id="-simple-select-label" sx={{ color: 'rgba(255,255,255,0.5)' }}>Select Subject</InputLabel>
                                             <Select
-                                                labelId="demo-simple-select-label"
-                                                id="demo-simple-select"
+                                                labelId="-simple-select-label"
+                                                id="-simple-select"
                                                 value={subjectName}
                                                 label="Choose an option"
                                                 onChange={changeHandler} required
@@ -169,10 +169,10 @@ const StudentAttendance = ({ situation }) => {
                                         </FormControl>
                                     }
                                     <FormControl fullWidth>
-                                        <InputLabel id="demo-simple-select-label" sx={{ color: 'rgba(255,255,255,0.5)' }}>Attendance Status</InputLabel>
+                                        <InputLabel id="-simple-select-label" sx={{ color: 'rgba(255,255,255,0.5)' }}>Attendance Status</InputLabel>
                                         <Select
-                                            labelId="demo-simple-select-label"
-                                            id="demo-simple-select"
+                                            labelId="-simple-select-label"
+                                            id="-simple-select"
                                             value={status}
                                             label="Choose an option"
                                             onChange={(event) => setStatus(event.target.value)}
